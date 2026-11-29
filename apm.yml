@@ -1,12 +1,13 @@
-{
-  "dependencies": {
-    "apm": []
-  },
-  "description": "KIAO Coder",
-  "name": "agent-kiao-coder",
-  "targets": [
-    "codex",
-    "claude"
-  ],
-  "version": "0.0.0"
-}
+name: agent-kiao-coder
+version: 1.0.0
+description: Handles complex coding work and maintains KIAO agentic resources.
+targets:
+    - codex
+    - claude
+dependencies:
+    apm:
+        - git: https://github.com/kiao-lp/agent-coder.git
+          ref: v1.2.5
+        - alias: kiao-agentic-resources
+          git: https://github.com/kiao-lp/skill-kiao-agentic-resources.git
+          ref: v1.0.0

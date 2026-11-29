@@ -2,7 +2,13 @@
   "id": "fb743ab0-923e-4719-be8e-a555a9713f98",
   "name": "KIAO Coder",
   "harness": "codex",
+  "harnesses": [
+    "codex",
+    "muse",
+    "claude",
+    "pi"
+  ],
   "createdAt": "2026-11-29T18:26:51.900786348Z",
-  "updatedAt": "2026-11-29T18:26:51.900786348Z",
-  "revision": 1
+  "updatedAt": "2026-11-29T18:28:04.284194511Z",
+  "revision": 2
 }
