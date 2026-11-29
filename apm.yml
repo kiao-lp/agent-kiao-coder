@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "apm": []
+  },
+  "description": "KIAO Coder",
+  "name": "agent-kiao-coder",
+  "targets": [
+    "codex",
+    "claude"
+  ],
+  "version": "0.0.0"
+}
