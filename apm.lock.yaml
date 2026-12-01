@@ -7,9 +7,9 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: agent-coder
   host: github.com
-  resolved_commit: bd7f9e36024e21bd4617c06ff8e192e1c556b589
-  resolved_ref: v1.5.0
-  version: 1.5.0
+  resolved_commit: 3ecbfe61847bc22f41254ed435d518a5591d459a
+  resolved_ref: v1.6.1
+  version: 1.6.1
   package_type: apm_package
   deployed_files:
   - .claude/agents/agent-coder.md
@@ -17,7 +17,7 @@ dependencies:
   deployed_file_hashes:
     .claude/agents/agent-coder.md: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
     .codex/agents/agent-coder.toml: sha256:2ff708c1562acb2e0459aa62427718aad2a151dd982a3be4ed82f925e14c54b1
-  content_hash: sha256:864781e5019e30006833b932cea969453f7794416d2201684c7b4893d642cd41
+  content_hash: sha256:25f18e8a50ff9cec353bc7950e2ec46c6e5b517573d26aa28cd53d0b53fef13f
   package_targets:
   - claude
   - codex
@@ -64,8 +64,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: coder-guidance
   host: github.com
-  resolved_commit: bd7f9e36024e21bd4617c06ff8e192e1c556b589
-  resolved_ref: bd7f9e36024e21bd4617c06ff8e192e1c556b589
+  resolved_commit: 3ecbfe61847bc22f41254ed435d518a5591d459a
+  resolved_ref: 3ecbfe61847bc22f41254ed435d518a5591d459a
   version: 1.0.0
   virtual_path: .apm/resources/coder-guidance
   is_virtual: true
@@ -88,8 +88,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-fetch
   host: github.com
-  resolved_commit: bd7f9e36024e21bd4617c06ff8e192e1c556b589
-  resolved_ref: bd7f9e36024e21bd4617c06ff8e192e1c556b589
+  resolved_commit: 3ecbfe61847bc22f41254ed435d518a5591d459a
+  resolved_ref: 3ecbfe61847bc22f41254ed435d518a5591d459a
   version: 1.1.0
   virtual_path: .apm/resources/mcp-fetch
   is_virtual: true
@@ -103,8 +103,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-markitdown
   host: github.com
-  resolved_commit: bd7f9e36024e21bd4617c06ff8e192e1c556b589
-  resolved_ref: bd7f9e36024e21bd4617c06ff8e192e1c556b589
+  resolved_commit: 3ecbfe61847bc22f41254ed435d518a5591d459a
+  resolved_ref: 3ecbfe61847bc22f41254ed435d518a5591d459a
   version: 1.0.1
   virtual_path: .apm/resources/mcp-markitdown
   is_virtual: true
@@ -118,8 +118,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-playwright
   host: github.com
-  resolved_commit: bd7f9e36024e21bd4617c06ff8e192e1c556b589
-  resolved_ref: bd7f9e36024e21bd4617c06ff8e192e1c556b589
+  resolved_commit: 3ecbfe61847bc22f41254ed435d518a5591d459a
+  resolved_ref: 3ecbfe61847bc22f41254ed435d518a5591d459a
   version: 1.0.1
   virtual_path: .apm/resources/mcp-playwright
   is_virtual: true
@@ -177,9 +177,9 @@ dependencies:
   alias: beautiful-prose
   name: beautiful-prose
   host: github.com
-  resolved_commit: 1a4effab0170c35776666069a202e8bd3d7845f6
-  resolved_ref: v1.0.0
-  version: 1.0.0
+  resolved_commit: 751e013a918b9797122d2b685c6d3d32ed4866a8
+  resolved_ref: v2.0.0
+  version: 2.0.0
   depth: 2
   resolved_by: kiao-lp/agent-coder
   package_type: hybrid
@@ -194,12 +194,12 @@ dependencies:
   - .claude/skills/beautiful-prose/apm.yml
   deployed_file_hashes:
     .agents/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
-    .agents/skills/beautiful-prose/SKILL.md: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
-    .agents/skills/beautiful-prose/apm.yml: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+    .agents/skills/beautiful-prose/SKILL.md: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
+    .agents/skills/beautiful-prose/apm.yml: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
     .claude/skills/beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
-    .claude/skills/beautiful-prose/SKILL.md: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
-    .claude/skills/beautiful-prose/apm.yml: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
-  content_hash: sha256:dae0c4b0228e42286da8747dc06a33782161372c69b9634f44487542d7d15c31
+    .claude/skills/beautiful-prose/SKILL.md: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
+    .claude/skills/beautiful-prose/apm.yml: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
+  content_hash: sha256:9faa1062654767d2f93358ec1be94b2acaf1869d6044d90fb88aa32f039c87c1
   package_targets:
   - claude
   - codex
@@ -584,7 +584,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+  content_hash: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
 - kind: project-relative
   target: claude
   value: .claude/skills/beautiful-prose/apm.yml
@@ -593,7 +593,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+  content_hash: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
 - kind: project-relative
   target: claude
   value: .claude/skills/coder-guidance
@@ -1151,7 +1151,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:1a45dbe99f4eb7447390d738f7776b4d5a7f979dd2669c450daf2f5daa3e84de
+  content_hash: sha256:f12d250349463bf868c278cf701a673446ea7090dc749386aa494f0fa5f6673b
 - kind: project-relative
   target: codex
   value: .agents/skills/beautiful-prose/apm.yml
@@ -1160,7 +1160,7 @@ deployments:
   owners:
   - kiao-lp/skill-beautiful-prose
   active_owner: kiao-lp/skill-beautiful-prose
-  content_hash: sha256:125624d0f8fd6cc2e9d48892c7d819a869055a9c860d54e58c1a4abc093d44b8
+  content_hash: sha256:b0914eeb3a5587a944ce4a822f845335e9983654802104801a9c50ed5c011e3b
 - kind: project-relative
   target: codex
   value: .agents/skills/coder-guidance
