@@ -1,15 +1,12 @@
 lockfile_version: '4'
 apm_version: 0.39.1
-manifest_targets:
-- claude
-- codex
 dependencies:
 - repo_url: kiao-lp/agent-coder
   name: agent-coder
   host: github.com
-  resolved_commit: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
-  resolved_ref: v1.8.0
-  version: 1.8.0
+  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_ref: v1.8.1
+  version: 1.8.1
   package_type: apm_package
   deployed_files:
   - .claude/agents/agent-coder.md
@@ -17,7 +14,7 @@ dependencies:
   deployed_file_hashes:
     .claude/agents/agent-coder.md: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
     .codex/agents/agent-coder.toml: sha256:2ff708c1562acb2e0459aa62427718aad2a151dd982a3be4ed82f925e14c54b1
-  content_hash: sha256:68cd2b1b9f3bcba778d255ec7992e50fda452eaf7d63258b3686ef09f3145381
+  content_hash: sha256:9373522aa2af2e71881b47a7db931a56ac90752ea06a4dc5d44795a7aa99f1cc
   package_targets:
   - claude
   - codex
@@ -64,8 +61,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: coder-guidance
   host: github.com
-  resolved_commit: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
-  resolved_ref: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
+  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
   version: 1.0.0
   virtual_path: .apm/resources/coder-guidance
   is_virtual: true
@@ -75,17 +72,21 @@ dependencies:
   deployed_files:
   - .agents/skills/coder-guidance
   - .agents/skills/coder-guidance/SKILL.md
+  - .claude/rules/coding-prose.md
+  - .claude/rules/software-design.md
   - .claude/skills/coder-guidance
   - .claude/skills/coder-guidance/SKILL.md
   deployed_file_hashes:
     .agents/skills/coder-guidance/SKILL.md: sha256:e727ae0ff61f929fe3954d064cd15b63f2796c7a241ee18784b22608009ca6ba
+    .claude/rules/coding-prose.md: sha256:44d81dd79ef20f441e4235e8537f533ab2eb1677edbb3c323eb7ad273b024f8c
+    .claude/rules/software-design.md: sha256:80d22daa158221fa5460ab2c02eb5a88ffb9c251241b7ef3eef87dd19993d6f8
     .claude/skills/coder-guidance/SKILL.md: sha256:e727ae0ff61f929fe3954d064cd15b63f2796c7a241ee18784b22608009ca6ba
   content_hash: sha256:639e570ecaf537503ec9d69e12d4ecae7f3ec99419d1ecd420207d82a93abbd6
 - repo_url: kiao-lp/agent-coder
   name: mcp-fetch
   host: github.com
-  resolved_commit: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
-  resolved_ref: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
+  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
   version: 1.1.0
   virtual_path: .apm/resources/mcp-fetch
   is_virtual: true
@@ -99,8 +100,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-markitdown
   host: github.com
-  resolved_commit: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
-  resolved_ref: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
+  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
   version: 1.0.1
   virtual_path: .apm/resources/mcp-markitdown
   is_virtual: true
@@ -114,8 +115,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-playwright
   host: github.com
-  resolved_commit: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
-  resolved_ref: 72e826a68cc0f5da40da4850591ad8d2ebbdf934
+  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
   version: 1.0.1
   virtual_path: .apm/resources/mcp-playwright
   is_virtual: true
@@ -512,6 +513,24 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:67f315ea6fcb4386952641b04af3daede9763738df6c6fc7518560439330527a
+- kind: project-relative
+  target: claude
+  value: .claude/rules/coding-prose.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/agent-coder/.apm/resources/coder-guidance
+  active_owner: kiao-lp/agent-coder/.apm/resources/coder-guidance
+  content_hash: sha256:44d81dd79ef20f441e4235e8537f533ab2eb1677edbb3c323eb7ad273b024f8c
+- kind: project-relative
+  target: claude
+  value: .claude/rules/software-design.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/agent-coder/.apm/resources/coder-guidance
+  active_owner: kiao-lp/agent-coder/.apm/resources/coder-guidance
+  content_hash: sha256:80d22daa158221fa5460ab2c02eb5a88ffb9c251241b7ef3eef87dd19993d6f8
 - kind: project-relative
   target: claude
   value: .claude/skills/archdia
