@@ -4,17 +4,17 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: agent-coder
   host: github.com
-  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
-  resolved_ref: v1.8.1
-  version: 1.8.1
+  resolved_commit: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
+  resolved_ref: v1.8.2
+  version: 1.8.2
   package_type: apm_package
   deployed_files:
   - .claude/agents/agent-coder.md
   - .codex/agents/agent-coder.toml
   deployed_file_hashes:
-    .claude/agents/agent-coder.md: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
-    .codex/agents/agent-coder.toml: sha256:2ff708c1562acb2e0459aa62427718aad2a151dd982a3be4ed82f925e14c54b1
-  content_hash: sha256:9373522aa2af2e71881b47a7db931a56ac90752ea06a4dc5d44795a7aa99f1cc
+    .claude/agents/agent-coder.md: sha256:8bb8245a2659648ed994906cc7bb513fdbcde12a8fc3a67bf4204d61a60a68d3
+    .codex/agents/agent-coder.toml: sha256:d1e27e85d21a83c67f6eb8f5dab4f282a216f01cb7e4bd488fc564ce206383e0
+  content_hash: sha256:87be2cfc4545d3d58923259fb362437ed5c3f0a9978034cc39149af17b128387
   package_targets:
   - claude
   - codex
@@ -61,8 +61,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: coder-guidance
   host: github.com
-  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
-  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_commit: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
+  resolved_ref: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
   version: 1.0.0
   virtual_path: .apm/resources/coder-guidance
   is_virtual: true
@@ -85,8 +85,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-fetch
   host: github.com
-  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
-  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_commit: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
+  resolved_ref: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
   version: 1.1.0
   virtual_path: .apm/resources/mcp-fetch
   is_virtual: true
@@ -100,8 +100,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-markitdown
   host: github.com
-  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
-  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_commit: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
+  resolved_ref: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
   version: 1.0.1
   virtual_path: .apm/resources/mcp-markitdown
   is_virtual: true
@@ -115,8 +115,8 @@ dependencies:
 - repo_url: kiao-lp/agent-coder
   name: mcp-playwright
   host: github.com
-  resolved_commit: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
-  resolved_ref: b3cdb83dae06b9cef9913b3536fb32b1ae8bf18f
+  resolved_commit: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
+  resolved_ref: f6d0c11841753fe68a565a4f18ceccb7e3b7d75f
   version: 1.0.1
   virtual_path: .apm/resources/mcp-playwright
   is_virtual: true
@@ -503,7 +503,7 @@ deployments:
   owners:
   - kiao-lp/agent-coder
   active_owner: kiao-lp/agent-coder
-  content_hash: sha256:d42cd7a07270e659751bacafe6e228149f061b0962f3995ac559487e2c6e5431
+  content_hash: sha256:8bb8245a2659648ed994906cc7bb513fdbcde12a8fc3a67bf4204d61a60a68d3
 - kind: project-relative
   target: claude
   value: .claude/agents/agent-kiao-coder.md
@@ -512,7 +512,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:67f315ea6fcb4386952641b04af3daede9763738df6c6fc7518560439330527a
+  content_hash: sha256:cbf0a81e029afb6bb80d49bf52b1819d264377d4475aecfc6fb9eecdd47bb872
 - kind: project-relative
   target: claude
   value: .claude/rules/coding-prose.md
@@ -1727,7 +1727,7 @@ deployments:
   owners:
   - kiao-lp/agent-coder
   active_owner: kiao-lp/agent-coder
-  content_hash: sha256:2ff708c1562acb2e0459aa62427718aad2a151dd982a3be4ed82f925e14c54b1
+  content_hash: sha256:d1e27e85d21a83c67f6eb8f5dab4f282a216f01cb7e4bd488fc564ce206383e0
 - kind: project-relative
   target: codex
   value: .codex/agents/agent-kiao-coder.toml
@@ -1736,7 +1736,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:b0a0580bb99a2511aa0dc638af4d1bc353500862f884d16f79cc532222e8feeb
+  content_hash: sha256:f2b0c5f5fd84bbfc27475c27ad98d6eb9baa1a495bdf6a2e5996e0cb91e250a3
 - kind: uri
   target: mcp
   value: fetch
@@ -1872,5 +1872,5 @@ local_deployed_files:
 - .claude/agents/agent-kiao-coder.md
 - .codex/agents/agent-kiao-coder.toml
 local_deployed_file_hashes:
-  .claude/agents/agent-kiao-coder.md: sha256:67f315ea6fcb4386952641b04af3daede9763738df6c6fc7518560439330527a
-  .codex/agents/agent-kiao-coder.toml: sha256:b0a0580bb99a2511aa0dc638af4d1bc353500862f884d16f79cc532222e8feeb
+  .claude/agents/agent-kiao-coder.md: sha256:cbf0a81e029afb6bb80d49bf52b1819d264377d4475aecfc6fb9eecdd47bb872
+  .codex/agents/agent-kiao-coder.toml: sha256:f2b0c5f5fd84bbfc27475c27ad98d6eb9baa1a495bdf6a2e5996e0cb91e250a3
